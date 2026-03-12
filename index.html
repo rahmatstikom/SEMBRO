@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Ujian Online</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body class="bg-slate-900 text-white flex items-center justify-center h-screen">
+
+<div class="text-center space-y-6">
+
+<h1 class="text-4xl font-bold">
+Ujian Online
+</h1>
+
+<p class="text-gray-400">
+Klik tombol untuk memulai ujian
+</p>
+
+<button id="startExam"
+class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-xl text-lg">
+
+Mulai Ujian
+
+</button>
+
+</div>
+
+
+<div id="examContainer" class="hidden fixed inset-0 bg-black">
+
+<iframe
+id="examFrame"
+class="w-full h-full"
+allow="fullscreen"
+></iframe>
+
+</div>
+
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Panel Guru</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body class="bg-slate-900 text-white h-screen flex items-center justify-center">
+
+<div id="loginBox" class="bg-slate-800 p-8 rounded-xl w-96 space-y-4">
+
+<h2 class="text-2xl font-bold text-center">
+Login Guru
+</h2>
+
+<input id="username"
+placeholder="Username"
+class="w-full p-2 rounded text-black">
+
+<input id="password"
+type="password"
+placeholder="Password"
+class="w-full p-2 rounded text-black">
+
+<button id="loginBtn"
+class="w-full bg-blue-600 py-2 rounded">
+Login
+</button>
+
+</div>
+
+
+<div id="panelGuru"
+class="hidden bg-slate-800 p-10 rounded-xl w-[500px] space-y-4">
+
+<h2 class="text-2xl font-bold text-center">
+Input Link Google Form
+</h2>
+
+<input id="formLink"
+placeholder="https://docs.google.com/forms/.../viewform?embedded=true"
+class="w-full p-2 rounded text-black">
+
+<button id="saveLink"
+class="w-full bg-green-600 py-2 rounded">
+Simpan Link
+</button>
+
+</div>
+
+<script src="supabase.js"></script>
+<script src="guru.js"></script>
+
+</body>
+</html>
